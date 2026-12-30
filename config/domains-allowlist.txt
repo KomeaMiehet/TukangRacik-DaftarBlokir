@@ -1,0 +1,100 @@
+# DNS servers list
+applied-privacy.net
+appliedprivacy.net
+censurfridns.dk
+dandelionsprout.asuscomm.com
+digitale-gesellschaft.ch
+dns.sb
+dns.snopyta.org
+dnscry.pt
+dnscrypt.ca
+dnsforge.de
+dnswarden.com
+faelix.net
+ffmuc.net
+getdnsapi.net
+lelux.fi
+libredns.gr
+libredns.gr.com
+libredns.org
+meganerd.nl
+neutopia.org
+nixnet.xyz
+opendns.com
+post-factum.tk
+rethinkdns.com
+seby.io
+securedns.eu
+tiar.app
+tiarap.org
+uncensoreddns.org
+# =connectivitycheck.android.com
+# =connectivitycheck.gstatic.com
+=connectivitycheck.grapheneos.network
+=metrics.torproject.org
+
+# aye
+mmg.whatsapp.net
+dit.whatsapp.net
+g.whatsapp.net
+whatsapp-chatd-edge-shv-01-iad3.facebook.com
+media.fplm6-1.fna.whatsapp.net
+media.fpku1-3.fna.whatsapp.net
+media.fpku1-2.fna.whatsapp.net
+media.fcgk7-1.fna.whatsapp.net
+media.fcgk7-2.fna.whatsapp.net
+tdw.telkomsel.com
+tdwcontent.telkomsel.com
+prd-idn-telkomsel-dap.timwe.com
+ciam.telkomsel.com
+portal-islam.id
+*.nixos.pool.ntp.org
+cdn.registry.fedoraproject.org
+yt3.ggpht.com
+jetbrains.com
+blogger.com
+blogspot.com
+static.itch.io
+img.itch.zone
+youtubei.googleapis.com
+accounts.google.com
+
+# GUGEL DRIVE
+# drive-thirdparty.googleusercontent.com
+# *.clients*.google.com
+
+# APLIKASI BEELINGUAPP
+# beelinguapp.firebaseio.com
+
+# APLIKASI ELSA
+# content-media.elsanow.co
+# *.appsflyer.com
+# *.googleapis.com
+# sdk.iad-06.braze.com
+# api.rudderlabs.com
+# api2.branch.io
+# api2.amplitude.com
+
+# APLIKASI HEADWAY
+# static.get-headway.com
+
+# APLIKASI BUSUU
+# cdn.busuu.com
+
+# AURORA
+# play-lh.googleusercontent.com
+# play.googleapis.com
+
+# CAPCAY
+# www.gstatic.com
+# www.google.com
+
+#GENERATE LINK
+# ajax.googleapis.com
+
+# xl
+# xlaxiata2.md-apis.medallia.com
+# *.googleapis.com
+# *.appsflyer.com
+# sdk-01.moengage.com
+# cdn.optimizely.com
